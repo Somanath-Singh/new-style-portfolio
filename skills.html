@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills — Alex Mercer</title>
+  <meta name="description" content="Alex Mercer's full technical skill set — Java, Spring Boot, React, TypeScript, AWS, Docker, Kubernetes, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar" role="navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">AM<span style="color:var(--accent-cyan)">.</span></a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<main>
+<section style="padding:120px 0 48px">
+  <div class="container">
+    <div class="tag reveal">Technical Skills</div>
+    <h1 class="reveal" style="font-size:clamp(2.4rem,6vw,4rem);margin-bottom:16px">
+      My <span class="gradient-text">Toolkit</span>
+    </h1>
+    <p class="reveal" style="color:var(--text-secondary);font-size:1.1rem;max-width:560px;line-height:1.75">
+      Seven years of continuous learning across the full stack — from JVM internals to modern frontend architecture.
+    </p>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="skills-layout">
+
+      <!-- ── Backend Skills (Bars) ── -->
+      <div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-title">Backend & Core Java</div>
+          <div id="backend-bars"></div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-title">Frontend</div>
+          <div id="frontend-bars"></div>
+        </div>
+      </div>
+
+      <!-- ── DevOps & DB Skills (Bars) ── -->
+      <div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-title">Databases</div>
+          <div id="db-bars"></div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-title">Cloud & DevOps</div>
+          <div id="devops-bars"></div>
+        </div>
+      </div>
+
+    </div><!-- end skills-layout -->
+
+    <!-- ── Bubble Grid ── -->
+    <div class="reveal" style="margin-top:64px">
+      <div class="section-header" style="margin-bottom:36px">
+        <div class="tag">Tools & Libraries</div>
+        <h2 style="font-size:1.8rem">Everything In Between</h2>
+      </div>
+      <div class="bubble-grid stagger-delay" id="tools-grid"></div>
+    </div>
+
+    <!-- ── Certifications ── -->
+    <div class="reveal" style="margin-top:64px">
+      <div class="section-header" style="margin-bottom:36px">
+        <div class="tag">Certifications</div>
+        <h2 style="font-size:1.8rem">Verified <span class="gradient-text">Credentials</span></h2>
+      </div>
+      <div class="cert-grid" id="certs-grid"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Skills Summary Strip ── -->
+<section class="section-sm">
+  <div class="container">
+    <div class="glass-card reveal" style="padding:40px">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:32px;text-align:center">
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-size:2.2rem;font-weight:800;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">15+</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.07em;margin-top:4px">Technologies</div>
+        </div>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-size:2.2rem;font-weight:800;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">3</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.07em;margin-top:4px">Cloud Platforms</div>
+        </div>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-size:2.2rem;font-weight:800;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">5</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.07em;margin-top:4px">Certifications</div>
+        </div>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-size:2.2rem;font-weight:800;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">40+</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.07em;margin-top:4px">Projects Shipped</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="footer-logo">AM.</span>
+    <span class="footer-text">© 2024 Alex Mercer</span>
+    <nav class="footer-links">
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+/* ── Skills Data ── */
+const BACKEND = [
+  { name: 'Java (8–21)', pct: 96 },
+  { name: 'Spring Boot / Spring Framework', pct: 94 },
+  { name: 'Microservices & REST API Design', pct: 92 },
+  { name: 'Apache Kafka / Event-Driven', pct: 86 },
+  { name: 'Hibernate / JPA', pct: 88 },
+  { name: 'gRPC / Protocol Buffers', pct: 78 },
+];
+
+const FRONTEND = [
+  { name: 'React 18 / Hooks / Context', pct: 90 },
+  { name: 'TypeScript', pct: 88 },
+  { name: 'HTML5 & CSS3 / SASS', pct: 92 },
+  { name: 'Angular 16+', pct: 78 },
+  { name: 'Redux / Zustand', pct: 82 },
+  { name: 'GraphQL / Apollo Client', pct: 74 },
+];
+
+const DATABASES = [
+  { name: 'PostgreSQL', pct: 90 },
+  { name: 'MySQL', pct: 88 },
+  { name: 'MongoDB', pct: 82 },
+  { name: 'Redis (Caching & Pub/Sub)', pct: 84 },
+  { name: 'Elasticsearch', pct: 76 },
+  { name: 'Cassandra', pct: 66 },
+];
+
+const DEVOPS = [
+  { name: 'AWS (EC2, RDS, S3, EKS, Lambda)', pct: 88 },
+  { name: 'Docker & Docker Compose', pct: 92 },
+  { name: 'Kubernetes / Helm', pct: 82 },
+  { name: 'Terraform / IaC', pct: 78 },
+  { name: 'CI/CD (GitHub Actions, Jenkins)', pct: 86 },
+  { name: 'Prometheus / Grafana', pct: 74 },
+];
+
+const TOOLS = [
+  { icon: '📨', name: 'Kafka' },
+  { icon: '🔴', name: 'Redis' },
+  { icon: '🐳', name: 'Docker' },
+  { icon: '☸️', name: 'K8s' },
+  { icon: '🌿', name: 'Git' },
+  { icon: '📡', name: 'REST' },
+  { icon: '🔗', name: 'gRPC' },
+  { icon: '⚡', name: 'GraphQL' },
+  { icon: '🔐', name: 'JWT/OAuth' },
+  { icon: '📊', name: 'Grafana' },
+  { icon: '🔭', name: 'Jaeger' },
+  { icon: '🔧', name: 'Maven' },
+  { icon: '🔨', name: 'Gradle' },
+  { icon: '🧪', name: 'JUnit 5' },
+  { icon: '🥒', name: 'Mockito' },
+  { icon: '📋', name: 'Jira' },
+  { icon: '📖', name: 'Confluence' },
+  { icon: '🔍', name: 'Sonar' },
+  { icon: '🎭', name: 'Playwright' },
+  { icon: '🌊', name: 'Airflow' },
+];
+
+const CERTS = [
+  { icon: '☁️', title: 'AWS Solutions Architect – Professional', issuer: 'Amazon Web Services • 2023' },
+  { icon: '☕', title: 'Oracle Certified Java SE 17 Professional', issuer: 'Oracle Corporation • 2022' },
+  { icon: '☸️', title: 'Certified Kubernetes App Developer (CKAD)', issuer: 'CNCF • 2022' },
+  { icon: '🌿', title: 'Spring Professional Developer', issuer: 'VMware / Broadcom • 2021' },
+  { icon: '🔐', title: 'Certified Application Security Engineer (CASE)', issuer: 'EC-Council • 2023' },
+];
+
+/* ── Render Skill Bars ── */
+function renderBars(data, containerId) {
+  const container = document.getElementById(containerId);
+  data.forEach(skill => {
+    const wrap = document.createElement('div');
+    wrap.className = 'skill-bar-wrap';
+    wrap.innerHTML = `
+      <div class="skill-bar-header">
+        <span class="skill-name">${skill.name}</span>
+        <span class="skill-pct">${skill.pct}%</span>
+      </div>
+      <div class="skill-bar-track" role="progressbar" aria-valuenow="${skill.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="${skill.name} proficiency">
+        <div class="skill-bar-fill" data-width="${skill.pct}"></div>
+      </div>
+    `;
+    container.appendChild(wrap);
+  });
+}
+
+/* ── Render Tools Bubbles ── */
+function renderTools() {
+  const grid = document.getElementById('tools-grid');
+  TOOLS.forEach((t, i) => {
+    const bubble = document.createElement('div');
+    bubble.className = 'skill-bubble reveal';
+    bubble.style.setProperty('--i', i);
+    bubble.innerHTML = `<span class="sb-icon" aria-hidden="true">${t.icon}</span>${t.name}`;
+    grid.appendChild(bubble);
+  });
+}
+
+/* ── Render Certs ── */
+function renderCerts() {
+  const grid = document.getElementById('certs-grid');
+  CERTS.forEach(c => {
+    const card = document.createElement('div');
+    card.className = 'cert-card';
+    card.innerHTML = `
+      <div class="cert-icon">${c.icon}</div>
+      <div>
+        <div class="cert-title">${c.title}</div>
+        <div class="cert-issuer">${c.issuer}</div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+renderBars(BACKEND, 'backend-bars');
+renderBars(FRONTEND, 'frontend-bars');
+renderBars(DATABASES, 'db-bars');
+renderBars(DEVOPS, 'devops-bars');
+renderTools();
+renderCerts();
+
+/* ── Animate skill bars when visible ── */
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+        const width = bar.dataset.width;
+        setTimeout(() => { bar.style.width = width + '%'; }, 100);
+      });
+      barObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.2 });
+
+document.querySelectorAll('.skill-category').forEach(el => barObserver.observe(el));
+
+/* ── Re-observe bubbles after render ── */
+setTimeout(() => {
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.05 });
+  document.querySelectorAll('.bubble-grid .reveal').forEach(el => obs.observe(el));
+}, 100);
+</script>
+</body>
+</html>

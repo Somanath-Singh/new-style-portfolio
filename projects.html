@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Alex Mercer</title>
+  <meta name="description" content="Browse Alex Mercer's portfolio of Java Spring Boot microservices, React applications, and full-stack projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar" role="navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">AM<span style="color:var(--accent-cyan)">.</span></a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<main>
+<section style="padding:120px 0 48px">
+  <div class="container">
+    <div class="tag reveal">Portfolio</div>
+    <h1 class="reveal" style="font-size:clamp(2.4rem,6vw,4rem);margin-bottom:16px">
+      Things I've <span class="gradient-text">Built</span>
+    </h1>
+    <p class="reveal" style="color:var(--text-secondary);font-size:1.1rem;max-width:560px;line-height:1.75">
+      Production-grade projects across backend microservices, full-stack applications, and cloud-native deployments.
+    </p>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="java">☕ Java / Spring</button>
+      <button class="filter-btn" data-filter="react">⚛️ React / Angular</button>
+      <button class="filter-btn" data-filter="fullstack">🏗️ Full-Stack</button>
+      <button class="filter-btn" data-filter="cloud">☁️ Cloud / DevOps</button>
+    </div>
+
+    <!-- Projects Grid — populated by JS -->
+    <div class="projects-grid" id="projects-grid" aria-label="Projects list">
+    </div>
+
+    <!-- Empty state -->
+    <div id="empty-state" style="display:none;text-align:center;padding:60px 0">
+      <div style="font-size:3rem;margin-bottom:16px">🔍</div>
+      <p style="color:var(--text-secondary)">No projects in this category yet.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GitHub CTA -->
+<section class="section-sm">
+  <div class="container">
+    <div class="glass-card reveal" style="padding:48px;text-align:center">
+      <div style="font-size:3rem;margin-bottom:16px">🐙</div>
+      <h2 style="font-size:1.8rem;margin-bottom:12px">Want to see more?</h2>
+      <p style="color:var(--text-secondary);margin-bottom:28px;max-width:420px;margin-left:auto;margin-right:auto">
+        These are a selection of public highlights. My GitHub has 80+ repositories including open-source contributions.
+      </p>
+      <a href="https://github.com/alexmercer" target="_blank" rel="noopener" class="btn btn-primary">
+        🐙 View GitHub Profile
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="footer-logo">AM.</span>
+    <span class="footer-text">© 2024 Alex Mercer</span>
+    <nav class="footer-links">
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+/* ── Projects Data ── */
+const PROJECTS = [
+  {
+    title: 'PayFlow — Payment Gateway',
+    category: 'java',
+    cat_label: 'Java / Spring Boot',
+    year: '2024',
+    desc: 'High-throughput payment processing engine handling 50K TPS with distributed saga pattern, idempotency keys, and real-time fraud detection via ML model integration.',
+    stack: ['Java 21', 'Spring Boot 3', 'Kafka', 'PostgreSQL', 'Redis', 'gRPC', 'Docker'],
+    emoji: '💳',
+    bg: 'linear-gradient(135deg,#0d1220,#1a0d3d)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+  {
+    title: 'ShopStream — E-commerce Platform',
+    category: 'fullstack',
+    cat_label: 'Full-Stack',
+    year: '2023',
+    desc: 'Full-stack e-commerce platform with Spring Boot backend, React storefront, Stripe integration, real-time inventory sync, and an admin analytics dashboard.',
+    stack: ['Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Redis', 'AWS'],
+    emoji: '🛒',
+    bg: 'linear-gradient(135deg,#0d1220,#1a2c0d)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+  {
+    title: 'CloudMesh — Kubernetes Orchestrator',
+    category: 'cloud',
+    cat_label: 'Cloud / DevOps',
+    year: '2024',
+    desc: 'Internal platform for spinning up isolated dev environments on AWS EKS. Features Terraform IaC modules, GitOps with ArgoCD, and a React control plane UI.',
+    stack: ['Kubernetes', 'Terraform', 'ArgoCD', 'AWS EKS', 'React', 'Go', 'Prometheus'],
+    emoji: '☸️',
+    bg: 'linear-gradient(135deg,#0a1020,#0d2030)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+  {
+    title: 'DataVault — Analytics API',
+    category: 'java',
+    cat_label: 'Java / Spring Boot',
+    year: '2023',
+    desc: 'Multi-tenant analytics REST API with Spring Data JPA, custom query DSL, role-based access control, and OpenAPI 3.0 documentation. Handles 5M+ data points daily.',
+    stack: ['Java 17', 'Spring Boot', 'Hibernate', 'MySQL', 'Spring Security', 'JWT', 'Swagger'],
+    emoji: '📊',
+    bg: 'linear-gradient(135deg,#120d1a,#0d1220)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+  {
+    title: 'TaskFlow — Project Manager',
+    category: 'react',
+    cat_label: 'React / Angular',
+    year: '2023',
+    desc: 'Jira-like project management SPA built with React, Redux Toolkit, and React Query. Features drag-and-drop Kanban board, real-time notifications via WebSocket, and team collaboration.',
+    stack: ['React 18', 'TypeScript', 'Redux Toolkit', 'React Query', 'WebSocket', 'CSS Modules'],
+    emoji: '📋',
+    bg: 'linear-gradient(135deg,#0d1220,#1a1a0d)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+  {
+    title: 'HealthPulse — Patient Portal',
+    category: 'fullstack',
+    cat_label: 'Full-Stack',
+    year: '2023',
+    desc: 'HIPAA-compliant healthcare portal with appointment scheduling, EHR integration, video consultations via WebRTC, and HL7 FHIR API endpoints.',
+    stack: ['Spring Boot', 'Angular', 'MongoDB', 'WebRTC', 'HL7 FHIR', 'Docker', 'GCP'],
+    emoji: '🏥',
+    bg: 'linear-gradient(135deg,#0d1a18,#0d1220)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+  {
+    title: 'EventSphere — Notification System',
+    category: 'java',
+    cat_label: 'Java / Spring Boot',
+    year: '2022',
+    desc: 'Distributed event-driven notification microservice supporting email, SMS, push, and webhooks. Built on Apache Kafka with retry queues and dead-letter topics.',
+    stack: ['Java', 'Spring Boot', 'Kafka', 'Twilio', 'Firebase', 'PostgreSQL', 'Redis'],
+    emoji: '🔔',
+    bg: 'linear-gradient(135deg,#1a0d12,#0d1220)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+  {
+    title: 'IntelliBoard — AI Dashboard',
+    category: 'react',
+    cat_label: 'React / Angular',
+    year: '2024',
+    desc: 'AI-powered business intelligence dashboard with real-time chart updates, natural language query interface, and exportable reports. Built with React 18 concurrent mode.',
+    stack: ['React 18', 'D3.js', 'TypeScript', 'OpenAI API', 'Recharts', 'TailwindCSS'],
+    emoji: '🤖',
+    bg: 'linear-gradient(135deg,#101020,#0d1a2a)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+  {
+    title: 'PipelineCI — CI/CD Automation',
+    category: 'cloud',
+    cat_label: 'Cloud / DevOps',
+    year: '2022',
+    desc: 'Self-hosted CI/CD platform with Java runner agents, pipeline-as-code YAML DSL, artifact registry, and Slack/Teams integration for deployment notifications.',
+    stack: ['Java', 'Spring Boot', 'Docker', 'Jenkins', 'AWS S3', 'React', 'WebSocket'],
+    emoji: '🚀',
+    bg: 'linear-gradient(135deg,#0d1a10,#0d1220)',
+    demo: '#',
+    code: 'https://github.com/alexmercer',
+  },
+];
+
+/* ── Render Projects ── */
+const grid = document.getElementById('projects-grid');
+const emptyState = document.getElementById('empty-state');
+const filterBtns = document.querySelectorAll('.filter-btn');
+
+function renderProjects(filter) {
+  const filtered = filter === 'all' ? PROJECTS : PROJECTS.filter(p => p.category === filter);
+  
+  // Clear
+  grid.innerHTML = '';
+
+  if (filtered.length === 0) {
+    emptyState.style.display = 'block';
+    return;
+  }
+  emptyState.style.display = 'none';
+
+  filtered.forEach((p, i) => {
+    const card = document.createElement('article');
+    card.className = 'glass-card project-card reveal';
+    card.style.transitionDelay = `${i * 60}ms`;
+    card.innerHTML = `
+      <div class="project-banner">
+        <div class="project-banner-inner" style="background:${p.bg}">
+          <span aria-hidden="true">${p.emoji}</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta">
+          <span class="project-cat">${p.cat_label}</span>
+          <span class="project-year">${p.year}</span>
+        </div>
+        <h3 class="project-title">${p.title}</h3>
+        <p class="project-desc">${p.desc}</p>
+        <div class="project-stack">
+          ${p.stack.map(t => `<span class="stack-tag">${t}</span>`).join('')}
+        </div>
+        <div class="project-links">
+          <a href="${p.demo}" class="project-link demo" target="_blank" rel="noopener" aria-label="Live demo of ${p.title}">
+            🔗 Live Demo
+          </a>
+          <a href="${p.code}" class="project-link code" target="_blank" rel="noopener" aria-label="GitHub code for ${p.title}">
+            🐙 Code
+          </a>
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+
+  // Re-trigger scroll observer for new cards
+  if (window._scrollObserver) {
+    document.querySelectorAll('#projects-grid .reveal:not(.visible)').forEach(el => {
+      window._scrollObserver.observe(el);
+    });
+  } else {
+    // Small delay to let DOM settle
+    setTimeout(() => {
+      document.querySelectorAll('#projects-grid .reveal').forEach(el => {
+        el.classList.add('visible');
+      });
+    }, 50);
+  }
+}
+
+// Initial render
+renderProjects('all');
+
+// Filter interactions
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    // Reset cards opacity for animation
+    document.querySelectorAll('#projects-grid .reveal').forEach(el => el.classList.remove('visible'));
+    
+    renderProjects(btn.dataset.filter);
+  });
+});
+
+// Expose observer to window so render can use it
+document.addEventListener('DOMContentLoaded', () => {
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  window._scrollObserver = obs;
+  document.querySelectorAll('#projects-grid .reveal').forEach(el => obs.observe(el));
+});
+</script>
+</body>
+</html>
